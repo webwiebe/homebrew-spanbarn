@@ -1,16 +1,16 @@
 class Sb < Formula
   desc "SpanBarn CLI — query traces, logs, metrics and prompt samples"
   homepage "https://github.com/wiebe-xyz/spanbarn"
-  version "0.3.646"
+  version "0.3.647"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://webwiebe.nl/brew/sb-darwin-amd64-0.3.646.tar.gz"
-      sha256 "6c94b1ae921731144deae3246409c33364f222ab0966d938b962831a93d9b930"
+      url "https://webwiebe.nl/brew/sb-darwin-amd64-0.3.647.tar.gz"
+      sha256 "885d7c69c3a080a618e6b13babd73b683fa5d92d6eaea1384db53ab443e779e2"
     elsif Hardware::CPU.arm?
-      url "https://webwiebe.nl/brew/sb-darwin-arm64-0.3.646.tar.gz"
-      sha256 "2dd57defeadcb499d101aca216a0bc1cd3b3508e9864f2c8aa7e77644b3887e1"
+      url "https://webwiebe.nl/brew/sb-darwin-arm64-0.3.647.tar.gz"
+      sha256 "f516b3d2ed2a08e5b8fd409dcfc31b0ee3c37790cb209afac8e6c2f83ce05210"
     end
   end
 
